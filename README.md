@@ -1,43 +1,41 @@
 # HTML Multimedia Integration
 
-## 📌 Description
-This project demonstrates how to integrate different multimedia elements into a webpage using HTML5. It includes audio playback, video playback, embedded YouTube videos, and Google Maps.
+## Description
+This project demonstrates how to integrate multimedia content into a webpage using HTML5. It includes audio playback, video playback, embedded YouTube videos, and Google Maps.
 
-## 🚀 Features
-- Audio Player using the HTML `<audio>` element.
-- Video Player using the HTML `<video>` element.
-- Embedded YouTube video using `<iframe>`.
-- Embedded Google Maps using `<iframe>`.
-- Support for multiple audio and video formats.
+## Features
+- Audio player (MP3 and OGG).
+- Video player (MP4 and WebM).
+- Embedded YouTube video.
+- Embedded Google Maps.
+- Video thumbnail using JPG.
+- HTML5 multimedia elements and iframe integration.
 
-## 🛠️ Technologies Used
+## Technologies Used
 - HTML5
-- Multimedia Elements
-- iframe Integration
+- Audio and Video Elements
+- iframe
 
-## 📂 Project Structure
+## Project Structure
 ```text
 HTML-Multimedia-Integration/
-│
-├── index.html
+├── HTML-Multimedia-Integration.html
 ├── marmixer-deep-sea-324392.mp3
-├── sample-audio.ogg
-├── sample-video.mp4
-├── sample-video.webm
-└── thumbnail.jpg
+│── sample-audio.ogg
+│── sample-video.mp4
+|── sample-video.webm
+│─ thumbnail.jpg
+└── README.md
 ```
 
-## ▶️ How to Run
-1. Clone this repository.
+## How to Run
+1. Clone the repository.
 2. Open the project folder.
-3. Open `index.html` in your web browser.
-4. Play the audio and video files or view the embedded content.
+3. Open `index.html` in a web browser.
+4. Test the audio and video players and embedded content.
 
-## 🎯 Objective
-To understand and practice HTML5 multimedia integration using audio, video, and iframe elements.
+## Objective
+To learn and practice HTML5 multimedia integration using audio, video, and iframe elements.
 
-## 👨‍💻 Author
+## Author
 **Surendra Kumar SK**
-
----
-⭐ If you find this project useful, feel free to star the repository!
