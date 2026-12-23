@@ -1,51 +1,68 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HTML Multimedia Example</title>
+    <title>HTML Multimedia Integration</title>
 </head>
 <body>
 
     <h1>HTML Multimedia Integration</h1>
     <hr>
 
-   <audio controls>
-    <source src="multimedia_assets/marmixer-deep-sea-324392.mp3" type="audio/mpeg">
-    <source src="multimedia_assets/sample-audio.ogg" type="audio/ogg">
-</audio>
-    
-<br> <br> <br>
-<video width="400" height="240" controls poster="multimedia_assets/thumbnail.jpg">
-    <source src="multimedia_assets/sample-video.mp4" type="video/mp4">
-    <source src="multimedia_assets/sample-video.webm" type="video/webm">
-    Your browser does not support the video tag.
-</video>
-    <br><br><hr>
+    <!-- 1. Audio Player -->
+    <h2>1. Audio Player</h2>
 
-    <!-- 3. YouTube Video Section -->
+    <audio controls>
+        <source src="marmixer-deep-sea-324392.mp3" type="audio/mpeg">
+        <source src="sample-audio.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <br><br>
+    <hr>
+
+    <!-- 2. Video Player -->
+    <h2>2. Video Player</h2>
+
+    <video width="400" height="240" controls poster="thumbnail.jpg">
+        <source src="sample-video.mp4" type="video/mp4">
+        <source src="sample-video.webm" type="video/webm">
+        Your browser does not support the video element.
+    </video>
+
+    <br><br>
+    <hr>
+
+    <!-- 3. Embedded YouTube Video -->
     <h2>3. Embedded YouTube Video</h2>
-    <!-- Replaced 'watch?v=' with 'embed/' for iframe compatibility -->
-    <iframe 
-        width="560" 
-        height="315" 
-        src="https://youtube.com" 
-        title="YouTube video player" 
-        frameborder="0" 
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+
+    <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/VIDEO_ID"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
         allowfullscreen>
     </iframe>
-    <br><br><hr>
 
-    <!-- 4. Map File Section -->
+    <br><br>
+    <hr>
+
+    <!-- 4. Embedded Google Map -->
     <h2>4. Embedded Google Map</h2>
-    <iframe 
-        src="https://google.com" 
-        width="600" 
-        height="450" 
-        frameborder="0"
-        allowfullscreen="" 
-        loading="lazy">
+
+    <iframe
+        src="https://www.google.com/maps?q=Kathmandu,Nepal&output=embed"
+        width="600"
+        height="450"
+        style="border:0;"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
     </iframe>
 
 </body>
